@@ -2,15 +2,17 @@
 # sequences on existing trees, with and without alignments, the incremental reconstruction of trees,
 # and the inference about samples and communities that rests on placements and trees.
 #
-# Started on 2026-11-26 from the maintainer's list for this hub. Authors, years, titles and links were
-# checked against Crossref, which gave the links that the list lacked; the titles are those the papers
-# print. Each formalization records the exact citation in its Phase 0, and corrects the entry here.
+# Started on 2026-11-26 from the maintainer's list for this hub. The families, their papers and the
+# order of the papers in each, by year, are those of the maintainer's catalogue of the field
+# (2026-11-28). The citations of the entries made before it were checked against Crossref; the
+# others are the catalogue's. Each formalization records the exact citation in its Phase 0, and
+# corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
 #               one, otherwise first author and year, with a keyword when two papers would share it
 #   family      the [[family]] it belongs to (each paper is in exactly one)
-#   order       its place in the family, by priority
+#   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (a structural, limit or estimation theorem), "theory+algorithm", or
 #               "method"
@@ -52,8 +54,6 @@ priority = "highest"
 # 1. General placement
 # ---------------------------------------------------------------------------------------------
 
-# Maximum-likelihood and Bayesian placement
-
 [[paper]]
 id = "mltreemap"
 family = 1
@@ -94,24 +94,9 @@ root = "Epa"
 status = "todo"
 
 [[paper]]
-id = "epa-ng"
-family = 1
-order = 4
-short = "EPA-ng"
-authors = "Barbera et al."
-year = "2019"
-title = "EPA-ng: Massively Parallel Evolutionary Placement of Genetic Sequences"
-url = "https://doi.org/10.1093/sysbio/syy054"
-kind = "method"
-root = "EpaNg"
-status = "todo"
-
-# Divide-and-conquer and scalable placement
-
-[[paper]]
 id = "sepp"
 family = 1
-order = 5
+order = 4
 short = "SEPP"
 authors = "Mirarab, Nguyen, Warnow"
 year = "2012"
@@ -122,9 +107,59 @@ root = "Sepp"
 status = "todo"
 
 [[paper]]
-id = "czech2019-multilevel"
+id = "matsen2012"
+family = 1
+order = 5
+authors = "Matsen et al."
+year = "2012"
+title = "A Format for Phylogenetic Placements"
+url = "https://doi.org/10.1371/journal.pone.0031009"
+kind = "method"
+root = "Matsen2012"
+status = "todo"
+
+[[paper]]
+id = "lshplace"
 family = 1
 order = 6
+short = "LSHPlace"
+authors = "Daniel, Jakub"
+year = "2012"
+title = "LSHPlace: Fast phylogenetic placement using locality-sensitive hashing"
+url = "https://doi.org/10.1142/9789814447973_0031"
+kind = "method"
+root = "Lshplace"
+status = "todo"
+
+[[paper]]
+id = "matsen2013-closest-leaf"
+family = 1
+order = 7
+authors = "Matsen, Gallagher, McCoy"
+year = "2013"
+title = "Minimizing the Average Distance to a Closest Leaf in a Phylogenetic Tree"
+url = "https://doi.org/10.1093/sysbio/syt044"
+kind = "theory+algorithm"
+root = "Matsen2013ClosestLeaf"
+status = "todo"
+
+[[paper]]
+id = "epa-ng"
+family = 1
+order = 8
+short = "EPA-ng"
+authors = "Barbera et al."
+year = "2019"
+title = "EPA-ng: Massively Parallel Evolutionary Placement of Genetic Sequences"
+url = "https://doi.org/10.1093/sysbio/syy054"
+kind = "method"
+root = "EpaNg"
+status = "todo"
+
+[[paper]]
+id = "czech2019-multilevel"
+family = 1
+order = 9
 authors = "Czech, Barbera, Stamatakis"
 year = "2019"
 title = "Methods for Automatic Reference Trees and Multilevel Phylogenetic Placement"
@@ -134,9 +169,86 @@ root = "Czech2019Multilevel"
 status = "todo"
 
 [[paper]]
+id = "apples"
+family = 1
+order = 10
+short = "APPLES"
+authors = "Balaban, Sarmashghi, Mirarab"
+year = "2020"
+title = "APPLES: Scalable Distance-Based Phylogenetic Placement with or without Alignments"
+url = "https://doi.org/10.1093/sysbio/syz063"
+kind = "theory+algorithm"
+root = "Apples"
+status = "todo"
+
+[[paper]]
+id = "genesis-gappa"
+family = 1
+order = 11
+short = "Genesis and Gappa"
+authors = "Czech, Barbera, Stamatakis"
+year = "2020"
+title = "Genesis and Gappa: Processing, Analyzing and Visualizing Phylogenetic (Placement) Data"
+url = "https://doi.org/10.1093/bioinformatics/btaa070"
+kind = "method"
+root = "GenesisGappa"
+status = "todo"
+
+[[paper]]
+id = "instral"
+family = 1
+order = 12
+short = "INSTRAL"
+authors = "Rabiee, Mirarab"
+year = "2019"
+title = "INSTRAL: Discordance-Aware Phylogenetic Placement Using Quartet Scores"
+url = "https://doi.org/10.1093/sysbio/syz045"
+kind = "theory+algorithm"
+root = "Instral"
+status = "todo"
+
+[[paper]]
+id = "misa"
+family = 1
+order = 13
+short = "MISA"
+authors = "Balaban, Mirarab"
+year = "2020"
+title = "Phylogenetic Double Placement of Mixed Samples"
+url = "https://doi.org/10.1093/bioinformatics/btaa489"
+kind = "theory+algorithm"
+root = "Misa"
+status = "todo"
+
+[[paper]]
+id = "barbera2021"
+family = 1
+order = 14
+authors = "Barbera, Stamatakis"
+year = "2021"
+title = "Efficient Memory Management in Likelihood-based Phylogenetic Placement"
+url = "https://doi.org/10.1109/ipdpsw52791.2021.00041"
+kind = "method"
+root = "Barbera2021"
+status = "todo"
+
+[[paper]]
+id = "pewo"
+family = 1
+order = 15
+short = "PEWO"
+authors = "Linard et al."
+year = "2021"
+title = "PEWO: a collection of workflows to benchmark phylogenetic placement"
+url = "https://doi.org/10.1093/bioinformatics/btaa657"
+kind = "method"
+root = "Pewo"
+status = "todo"
+
+[[paper]]
 id = "pplacer-dc"
 family = 1
-order = 7
+order = 16
 short = "pplacerDC"
 authors = "Koning, Phillips, Warnow"
 year = "2021"
@@ -149,7 +261,7 @@ status = "todo"
 [[paper]]
 id = "pplacer-xr"
 family = 1
-order = 8
+order = 17
 short = "pplacer-XR"
 authors = "Wedell, Cai, Warnow"
 year = "2021"
@@ -161,9 +273,85 @@ status = "todo"
 note = "May share a repository with SCAMPP, where their results overlap"
 
 [[paper]]
+id = "hasan2022"
+family = 1
+order = 18
+authors = "Hasan et al."
+year = "2022"
+title = "Distance-Based Phylogenetic Placement with Statistical Support"
+url = "https://doi.org/10.3390/biology11081212"
+kind = "theory+algorithm"
+root = "Hasan2022"
+status = "todo"
+
+[[paper]]
+id = "apples-2"
+family = 1
+order = 19
+short = "APPLES-2"
+authors = "Balaban et al."
+year = "2022"
+title = "Fast and Accurate Distance-Based Phylogenetic Placement Using Divide and Conquer"
+url = "https://doi.org/10.1111/1755-0998.13527"
+kind = "method"
+root = "Apples2"
+status = "todo"
+
+[[paper]]
+id = "jiang2022"
+family = 1
+order = 20
+authors = "Jiang, Tabaghi, Mirarab"
+year = "2022"
+title = "Learning Hyperbolic Embedding for Phylogenetic Tree Placement and Updates"
+url = "https://doi.org/10.3390/biology11091256"
+kind = "theory+algorithm"
+root = "Jiang2022"
+status = "todo"
+
+[[paper]]
+id = "pathphynder"
+family = 1
+order = 21
+short = "pathPhynder"
+authors = "Martiniano et al."
+year = "2022"
+title = "Placing Ancient DNA Sequences into Reference Phylogenies"
+url = "https://doi.org/10.1093/molbev/msac017"
+kind = "method"
+root = "Pathphynder"
+status = "todo"
+
+[[paper]]
+id = "depp"
+family = 1
+order = 22
+short = "DEPP"
+authors = "Jiang et al."
+year = "2023"
+title = "DEPP: Deep Learning Enables Extending Species Trees Using Single Genes"
+url = "https://doi.org/10.1093/sysbio/syac031"
+kind = "method"
+root = "Depp"
+status = "todo"
+
+[[paper]]
+id = "scampp-fasttree"
+family = 1
+order = 23
+short = "SCAMPP+FastTree"
+authors = "Chu, Warnow"
+year = "2023"
+title = "SCAMPP+FastTree: Improving Scalability for Likelihood-Based Phylogenetic Placement"
+url = "https://doi.org/10.1093/bioadv/vbad008"
+kind = "method"
+root = "ScamppFasttree"
+status = "todo"
+
+[[paper]]
 id = "scampp"
 family = 1
-order = 9
+order = 24
 short = "SCAMPP"
 authors = "Wedell, Cai, Warnow"
 year = "2023"
@@ -175,22 +363,21 @@ status = "todo"
 note = "May share a repository with pplacer-XR, where their results overlap"
 
 [[paper]]
-id = "scampp-fasttree"
+id = "jiang2024"
 family = 1
-order = 10
-short = "SCAMPP+FastTree"
-authors = "Chu, Warnow"
-year = "2023"
-title = "SCAMPP+FastTree: Improving Scalability for Likelihood-Based Phylogenetic Placement"
-url = "https://doi.org/10.1093/bioadv/vbad008"
+order = 25
+authors = "Jiang et al."
+year = "2024"
+title = "Scaling DEPP Phylogenetic Placement to Ultra-Large Reference Trees: A Tree-Aware Ensemble Approach"
+url = "https://doi.org/10.1093/bioinformatics/btae361"
 kind = "method"
-root = "ScamppFasttree"
+root = "Jiang2024"
 status = "todo"
 
 [[paper]]
 id = "bscampp"
 family = 1
-order = 11
+order = 26
 short = "BSCAMPP"
 authors = "Wedell, Shen, Warnow"
 year = "2025"
@@ -201,150 +388,29 @@ root = "Bscampp"
 status = "todo"
 note = "The journal version, which supersedes the conference version"
 
-# Distance-based placement and statistical guarantees
-
 [[paper]]
-id = "apples"
+id = "gplace"
 family = 1
-order = 12
-short = "APPLES"
-authors = "Balaban, Sarmashghi, Mirarab"
-year = "2020"
-title = "APPLES: Scalable Distance-Based Phylogenetic Placement with or without Alignments"
-url = "https://doi.org/10.1093/sysbio/syz063"
-kind = "theory+algorithm"
-root = "Apples"
-status = "todo"
-
-[[paper]]
-id = "apples-2"
-family = 1
-order = 13
-short = "APPLES-2"
-authors = "Balaban et al."
-year = "2022"
-title = "Fast and Accurate Distance-Based Phylogenetic Placement Using Divide and Conquer"
-url = "https://doi.org/10.1111/1755-0998.13527"
+order = 27
+short = "gPlace"
+authors = "Chaumeil, Parks"
+year = "2026"
+title = "gPlace: fast, memory-bounded phylogenetic placement with results identical to pplacer"
+url = "https://doi.org/10.64898/2026.11.23.768714"
 kind = "method"
-root = "Apples2"
+root = "Gplace"
 status = "todo"
 
 [[paper]]
-id = "hasan2022"
+id = "markin2026"
 family = 1
-order = 14
-authors = "Hasan et al."
-year = "2022"
-title = "Distance-Based Phylogenetic Placement with Statistical Support"
-url = "https://doi.org/10.3390/biology11081212"
-kind = "theory+algorithm"
-root = "Hasan2022"
-status = "todo"
-
-# Species-tree placement and gene-tree discordance
-
-[[paper]]
-id = "instral"
-family = 1
-order = 15
-short = "INSTRAL"
-authors = "Rabiee, Mirarab"
-year = "2019"
-title = "INSTRAL: Discordance-Aware Phylogenetic Placement Using Quartet Scores"
-url = "https://doi.org/10.1093/sysbio/syz045"
-kind = "theory+algorithm"
-root = "Instral"
-status = "todo"
-
-[[paper]]
-id = "jiang2022"
-family = 1
-order = 16
-authors = "Jiang, Tabaghi, Mirarab"
-year = "2022"
-title = "Learning Hyperbolic Embedding for Phylogenetic Tree Placement and Updates"
-url = "https://doi.org/10.3390/biology11091256"
-kind = "theory+algorithm"
-root = "Jiang2022"
-status = "todo"
-
-[[paper]]
-id = "depp"
-family = 1
-order = 17
-short = "DEPP"
-authors = "Jiang et al."
-year = "2023"
-title = "DEPP: Deep Learning Enables Extending Species Trees Using Single Genes"
-url = "https://doi.org/10.1093/sysbio/syac031"
+order = 28
+authors = "Markin, Anderson"
+year = "2026"
+title = "Splicer: Phylogenetic Placement in Sub-Linear Time"
+url = "https://doi.org/10.64898/2026.02.10.705130"
 kind = "method"
-root = "Depp"
-status = "todo"
-
-[[paper]]
-id = "jiang2024"
-family = 1
-order = 18
-authors = "Jiang et al."
-year = "2024"
-title = "Scaling DEPP Phylogenetic Placement to Ultra-Large Reference Trees: A Tree-Aware Ensemble Approach"
-url = "https://doi.org/10.1093/bioinformatics/btae361"
-kind = "method"
-root = "Jiang2024"
-status = "todo"
-
-# Mixed-sample phylogenetic placement
-
-[[paper]]
-id = "misa"
-family = 1
-order = 19
-short = "MISA"
-authors = "Balaban, Mirarab"
-year = "2020"
-title = "Phylogenetic Double Placement of Mixed Samples"
-url = "https://doi.org/10.1093/bioinformatics/btaa489"
-kind = "theory+algorithm"
-root = "Misa"
-status = "todo"
-
-# Reference selection and placement representation
-
-[[paper]]
-id = "matsen2012"
-family = 1
-order = 20
-authors = "Matsen et al."
-year = "2012"
-title = "A Format for Phylogenetic Placements"
-url = "https://doi.org/10.1371/journal.pone.0031009"
-kind = "method"
-root = "Matsen2012"
-status = "todo"
-
-[[paper]]
-id = "matsen2013-closest-leaf"
-family = 1
-order = 21
-authors = "Matsen, Gallagher, McCoy"
-year = "2013"
-title = "Minimizing the Average Distance to a Closest Leaf in a Phylogenetic Tree"
-url = "https://doi.org/10.1093/sysbio/syt044"
-kind = "theory+algorithm"
-root = "Matsen2013ClosestLeaf"
-status = "todo"
-
-[[paper]]
-id = "genesis-gappa"
-family = 1
-order = 22
-short = "Genesis and Gappa"
-authors = "Czech, Barbera, Stamatakis"
-year = "2020"
-title = "Genesis and Gappa: Processing, Analyzing and Visualizing Phylogenetic (Placement) Data"
-url = "https://doi.org/10.1093/bioinformatics/btaa070"
-kind = "method"
-root = "GenesisGappa"
+root = "Markin2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -352,22 +418,9 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "skmer"
-family = 2
-order = 1
-short = "Skmer"
-authors = "Sarmashghi et al."
-year = "2019"
-title = "Skmer: Assembly-Free and Alignment-Free Sample Identification Using Genome Skims"
-url = "https://doi.org/10.1186/s13059-019-1632-4"
-kind = "theory+algorithm"
-root = "Skmer"
-status = "todo"
-
-[[paper]]
 id = "rappas"
 family = 2
-order = 2
+order = 1
 short = "RAPPAS"
 authors = "Linard, Swenson, Pardi"
 year = "2019"
@@ -375,6 +428,19 @@ title = "Rapid Alignment-Free Phylogenetic Identification of Metagenomic Sequenc
 url = "https://doi.org/10.1093/bioinformatics/btz068"
 kind = "method"
 root = "Rappas"
+status = "todo"
+
+[[paper]]
+id = "skmer"
+family = 2
+order = 2
+short = "Skmer"
+authors = "Sarmashghi et al."
+year = "2019"
+title = "Skmer: Assembly-Free and Alignment-Free Sample Identification Using Genome Skims"
+url = "https://doi.org/10.1186/s13059-019-1632-4"
+kind = "theory+algorithm"
+root = "Skmer"
 status = "todo"
 
 [[paper]]
@@ -391,27 +457,27 @@ root = "AppSpam"
 status = "todo"
 
 [[paper]]
-id = "rachtman2022"
-family = 2
-order = 4
-authors = "Rachtman et al."
-year = "2022"
-title = "Quantifying the Uncertainty of Assembly-Free Genome-Wide Distance Estimates and Phylogenetic Relationships Using Subsampling"
-url = "https://doi.org/10.1016/j.cels.2022.06.007"
-kind = "theory+algorithm"
-root = "Rachtman2022"
-status = "todo"
-
-[[paper]]
 id = "balaban2022"
 family = 2
-order = 5
+order = 4
 authors = "Balaban et al."
 year = "2022"
 title = "Genome-Wide Alignment-Free Phylogenetic Distance Estimation Under a No Strand-Bias Model"
 url = "https://doi.org/10.1093/bioadv/vbac055"
 kind = "theory+algorithm"
 root = "Balaban2022"
+status = "todo"
+
+[[paper]]
+id = "rachtman2022"
+family = 2
+order = 5
+authors = "Rachtman et al."
+year = "2022"
+title = "Quantifying the Uncertainty of Assembly-Free Genome-Wide Distance Estimates and Phylogenetic Relationships Using Subsampling"
+url = "https://doi.org/10.1016/j.cels.2022.06.007"
+kind = "theory+algorithm"
+root = "Rachtman2022"
 status = "todo"
 
 [[paper]]
@@ -482,22 +548,9 @@ root = "Usher"
 status = "todo"
 
 [[paper]]
-id = "pathphynder"
-family = 3
-order = 2
-short = "pathPhynder"
-authors = "Martiniano et al."
-year = "2022"
-title = "Placing Ancient DNA Sequences into Reference Phylogenies"
-url = "https://doi.org/10.1093/molbev/msac017"
-kind = "method"
-root = "Pathphynder"
-status = "todo"
-
-[[paper]]
 id = "matoptimize"
 family = 3
-order = 3
+order = 2
 short = "matOptimize"
 authors = "Ye et al."
 year = "2022"
@@ -505,6 +558,18 @@ title = "matOptimize: A Parallel Tree Optimization Method Enables Online Phyloge
 url = "https://doi.org/10.1093/bioinformatics/btac401"
 kind = "method"
 root = "Matoptimize"
+status = "todo"
+
+[[paper]]
+id = "zaharias2022"
+family = 3
+order = 3
+authors = "Zaharias, Warnow"
+year = "2022"
+title = "Recent progress on methods for estimating and updating large phylogenies"
+url = "https://doi.org/10.1098/rstb.2021.0244"
+kind = "method"
+root = "Zaharias2022"
 status = "todo"
 
 [[paper]]
@@ -547,21 +612,9 @@ root = "Sprta"
 status = "todo"
 
 [[paper]]
-id = "demaio2026"
-family = 3
-order = 7
-authors = "De Maio et al."
-year = "2026"
-title = "Rate Variation and Recurrent Sequence Errors in Pandemic-Scale Phylogenetics"
-url = "https://doi.org/10.1038/s41592-025-02932-8"
-kind = "method"
-root = "Demaio2026"
-status = "todo"
-
-[[paper]]
 id = "panmap"
 family = 3
-order = 8
+order = 7
 short = "Panmap"
 authors = "Kramer et al."
 year = "2026"
@@ -571,354 +624,26 @@ kind = "method"
 root = "Panmap"
 status = "todo"
 
+[[paper]]
+id = "demaio2026"
+family = 3
+order = 8
+authors = "De Maio et al."
+year = "2026"
+title = "Rate Variation and Recurrent Sequence Errors in Pandemic-Scale Phylogenetics"
+url = "https://doi.org/10.1038/s41592-025-02932-8"
+kind = "method"
+root = "Demaio2026"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 4. Phylogenetic metagenomics
 # ---------------------------------------------------------------------------------------------
 
-# Phylogenetic taxonomic assignment, species detection and abundance estimation
-
-[[paper]]
-id = "carma"
-family = 4
-order = 1
-short = "CARMA"
-authors = "Krause et al."
-year = "2008"
-title = "Phylogenetic Classification of Short Environmental DNA Fragments"
-url = "https://doi.org/10.1093/nar/gkn038"
-kind = "method"
-root = "Carma"
-status = "todo"
-
-[[paper]]
-id = "munch2008-assignment"
-family = 4
-order = 2
-authors = "Munch et al."
-year = "2008"
-title = "Statistical Assignment of DNA Sequences Using Bayesian Phylogenetics"
-url = "https://doi.org/10.1080/10635150802422316"
-kind = "theory+algorithm"
-root = "Munch2008Assignment"
-status = "todo"
-
-[[paper]]
-id = "munch2008-barcoding"
-family = 4
-order = 3
-authors = "Munch et al."
-year = "2008"
-title = "Fast Phylogenetic DNA Barcoding"
-url = "https://doi.org/10.1098/rstb.2008.0169"
-kind = "method"
-root = "Munch2008Barcoding"
-status = "todo"
-
-[[paper]]
-id = "phylosift"
-family = 4
-order = 4
-short = "PhyloSift"
-authors = "Darling et al."
-year = "2014"
-title = "PhyloSift: Phylogenetic Analysis of Genomes and Metagenomes"
-url = "https://doi.org/10.7717/peerj.243"
-kind = "method"
-root = "Phylosift"
-status = "todo"
-
-[[paper]]
-id = "tipp"
-family = 4
-order = 5
-short = "TIPP"
-authors = "Nguyen et al."
-year = "2014"
-title = "TIPP: Taxonomic Identification and Phylogenetic Profiling"
-url = "https://doi.org/10.1093/bioinformatics/btu721"
-kind = "method"
-root = "Tipp"
-status = "todo"
-
-[[paper]]
-id = "sativa"
-family = 4
-order = 6
-short = "SATIVA"
-authors = "Kozlov et al."
-year = "2016"
-title = "Phylogeny-Aware Identification and Correction of Taxonomically Mislabeled Sequences"
-url = "https://doi.org/10.1093/nar/gkw396"
-kind = "method"
-root = "Sativa"
-status = "todo"
-
-[[paper]]
-id = "hmmufotu"
-family = 4
-order = 7
-short = "HmmUFOtu"
-authors = "Zheng et al."
-year = "2018"
-title = "HmmUFOtu: An HMM and Phylogenetic Placement Based Ultra-Fast Taxonomic Assignment and OTU Picking Tool for Microbiome Amplicon Sequencing Studies"
-url = "https://doi.org/10.1186/s13059-018-1450-0"
-kind = "method"
-root = "Hmmufotu"
-status = "todo"
-
-[[paper]]
-id = "janssen2018"
-family = 4
-order = 8
-authors = "Janssen et al."
-year = "2018"
-title = "Phylogenetic Placement of Exact Amplicon Sequences Improves Associations with Clinical Information"
-url = "https://doi.org/10.1128/mSystems.00021-18"
-kind = "method"
-root = "Janssen2018"
-status = "todo"
-
-[[paper]]
-id = "tipp2"
-family = 4
-order = 9
-short = "TIPP2"
-authors = "Shah et al."
-year = "2021"
-title = "TIPP2: Metagenomic Taxonomic Profiling Using Phylogenetic Markers"
-url = "https://doi.org/10.1093/bioinformatics/btab023"
-kind = "method"
-root = "Tipp2"
-status = "todo"
-
-[[paper]]
-id = "tronko"
-family = 4
-order = 10
-short = "Tronko"
-authors = "Pipes, Nielsen"
-year = "2024"
-title = "A Rapid Phylogeny-Based Method for Accurate Community Profiling of Large-Scale Metabarcoding Datasets"
-url = "https://doi.org/10.7554/eLife.85794"
-kind = "method"
-root = "Tronko"
-status = "todo"
-
-[[paper]]
-id = "tipp3"
-family = 4
-order = 11
-short = "TIPP3"
-authors = "Shen et al."
-year = "2025"
-title = "TIPP3 and TIPP3-fast: Improved Abundance Profiling in Metagenomics"
-url = "https://doi.org/10.1371/journal.pcbi.1012593"
-kind = "method"
-root = "Tipp3"
-status = "todo"
-
-[[paper]]
-id = "tipp-sd"
-family = 4
-order = 12
-short = "TIPP-SD"
-authors = "Shen et al."
-year = "2026"
-title = "TIPP-SD: A New Method for Species Detection in Microbiomes"
-url = "https://doi.org/10.1371/journal.pcbi.1014347"
-kind = "method"
-root = "TippSd"
-status = "todo"
-
-# Gene-centric phylogenetic profiling
-
-[[paper]]
-id = "amphora"
-family = 4
-order = 13
-short = "AMPHORA"
-authors = "Wu, Eisen"
-year = "2008"
-title = "A Simple, Fast, and Accurate Method of Phylogenomic Inference"
-url = "https://doi.org/10.1186/gb-2008-9-10-r151"
-kind = "method"
-root = "Amphora"
-status = "todo"
-
-[[paper]]
-id = "amphora2"
-family = 4
-order = 14
-short = "AMPHORA2"
-authors = "Wu, Scott"
-year = "2012"
-title = "Phylogenomic Analysis of Bacterial and Archaeal Sequences with AMPHORA2"
-url = "https://doi.org/10.1093/bioinformatics/bts079"
-kind = "method"
-root = "Amphora2"
-status = "todo"
-
-[[paper]]
-id = "metannotate"
-family = 4
-order = 15
-short = "MetAnnotate"
-authors = "Petrenko et al."
-year = "2015"
-title = "MetAnnotate: Function-Specific Taxonomic Profiling and Comparison of Metagenomes"
-url = "https://doi.org/10.1186/s12915-015-0195-4"
-kind = "method"
-root = "Metannotate"
-status = "todo"
-
-[[paper]]
-id = "graftm"
-family = 4
-order = 16
-short = "GraftM"
-authors = "Boyd, Woodcroft, Tyson"
-year = "2018"
-title = "GraftM: A Tool for Scalable, Phylogenetically Informed Classification of Genes Within Metagenomes"
-url = "https://doi.org/10.1093/nar/gky174"
-kind = "method"
-root = "Graftm"
-status = "todo"
-
-[[paper]]
-id = "phylomagnet"
-family = 4
-order = 17
-short = "PhyloMagnet"
-authors = "Schön, Eme, Ettema"
-year = "2020"
-title = "PhyloMagnet: Fast and Accurate Screening of Short-Read Meta-Omics Data Using Gene-Centric Phylogenetics"
-url = "https://doi.org/10.1093/bioinformatics/btz799"
-kind = "method"
-root = "Phylomagnet"
-status = "todo"
-
-[[paper]]
-id = "treesapp"
-family = 4
-order = 18
-short = "TreeSAPP"
-authors = "Morgan-Lang et al."
-year = "2020"
-title = "TreeSAPP: The Tree-Based Sensitive and Accurate Phylogenetic Profiler"
-url = "https://doi.org/10.1093/bioinformatics/btaa588"
-kind = "method"
-root = "Treesapp"
-status = "todo"
-
-# Phylogenomic classification of microbial genomes
-
-[[paper]]
-id = "gtdb-tk"
-family = 4
-order = 19
-short = "GTDB-Tk"
-authors = "Chaumeil et al."
-year = "2020"
-title = "GTDB-Tk: A Toolkit to Classify Genomes with the Genome Taxonomy Database"
-url = "https://doi.org/10.1093/bioinformatics/btz848"
-kind = "method"
-root = "GtdbTk"
-status = "todo"
-
-[[paper]]
-id = "gtdb-tk-2"
-family = 4
-order = 20
-short = "GTDB-Tk v2"
-authors = "Chaumeil et al."
-year = "2022"
-title = "GTDB-Tk v2: Memory Friendly Classification with the Genome Taxonomy Database"
-url = "https://doi.org/10.1093/bioinformatics/btac672"
-kind = "method"
-root = "GtdbTk2"
-status = "todo"
-
-# Phylogenetic diversity and sampling theory
-
-[[paper]]
-id = "faith1992"
-family = 4
-order = 21
-authors = "Faith"
-year = "1992"
-title = "Conservation Evaluation and Phylogenetic Diversity"
-url = "https://doi.org/10.1016/0006-3207(92)91201-3"
-kind = "theory"
-root = "Faith1992"
-status = "todo"
-
-[[paper]]
-id = "chao2010"
-family = 4
-order = 22
-authors = "Chao, Chiu, Jost"
-year = "2010"
-title = "Phylogenetic Diversity Measures Based on Hill Numbers"
-url = "https://doi.org/10.1098/rstb.2010.0272"
-kind = "theory"
-root = "Chao2010"
-status = "todo"
-
-[[paper]]
-id = "nipperess2013"
-family = 4
-order = 23
-authors = "Nipperess, Matsen"
-year = "2013"
-title = "The Mean and Variance of Phylogenetic Diversity Under Rarefaction"
-url = "https://doi.org/10.1111/2041-210X.12042"
-kind = "theory"
-root = "Nipperess2013"
-status = "todo"
-
-[[paper]]
-id = "mccoy2013"
-family = 4
-order = 24
-authors = "McCoy, Matsen"
-year = "2013"
-title = "Abundance-Weighted Phylogenetic Diversity Measures Distinguish Microbial Community States and Are Robust to Sampling Depth"
-url = "https://doi.org/10.7717/peerj.157"
-kind = "theory+algorithm"
-root = "Mccoy2013"
-status = "todo"
-
-[[paper]]
-id = "chao2015"
-family = 4
-order = 25
-authors = "Chao et al."
-year = "2015"
-title = "Rarefaction and Extrapolation of Phylogenetic Diversity"
-url = "https://doi.org/10.1111/2041-210X.12247"
-kind = "theory+algorithm"
-root = "Chao2015"
-status = "todo"
-
-[[paper]]
-id = "scrapp"
-family = 4
-order = 26
-short = "SCRAPP"
-authors = "Barbera et al."
-year = "2021"
-title = "SCRAPP: A Tool to Assess the Diversity of Microbial Samples from Phylogenetic Placements"
-url = "https://doi.org/10.1111/1755-0998.13255"
-kind = "method"
-root = "Scrapp"
-status = "todo"
-
-# Phylogenetic community distances and clustering
-
 [[paper]]
 id = "unifrac"
 family = 4
-order = 27
+order = 1
 short = "UniFrac"
 authors = "Lozupone, Knight"
 year = "2005"
@@ -931,7 +656,7 @@ status = "todo"
 [[paper]]
 id = "lozupone2007"
 family = 4
-order = 28
+order = 2
 authors = "Lozupone et al."
 year = "2007"
 title = "Quantitative and Qualitative β Diversity Measures Lead to Different Insights into Factors That Structure Microbial Communities"
@@ -941,9 +666,71 @@ root = "Lozupone2007"
 status = "todo"
 
 [[paper]]
+id = "amphora"
+family = 4
+order = 3
+short = "AMPHORA"
+authors = "Wu, Eisen"
+year = "2008"
+title = "A Simple, Fast, and Accurate Method of Phylogenomic Inference"
+url = "https://doi.org/10.1186/gb-2008-9-10-r151"
+kind = "method"
+root = "Amphora"
+status = "todo"
+
+[[paper]]
+id = "munch2008-barcoding"
+family = 4
+order = 4
+authors = "Munch et al."
+year = "2008"
+title = "Fast Phylogenetic DNA Barcoding"
+url = "https://doi.org/10.1098/rstb.2008.0169"
+kind = "method"
+root = "Munch2008Barcoding"
+status = "todo"
+
+[[paper]]
+id = "carma"
+family = 4
+order = 5
+short = "CARMA"
+authors = "Krause et al."
+year = "2008"
+title = "Phylogenetic Classification of Short Environmental DNA Fragments"
+url = "https://doi.org/10.1093/nar/gkn038"
+kind = "method"
+root = "Carma"
+status = "todo"
+
+[[paper]]
+id = "munch2008-assignment"
+family = 4
+order = 6
+authors = "Munch et al."
+year = "2008"
+title = "Statistical Assignment of DNA Sequences Using Bayesian Phylogenetics"
+url = "https://doi.org/10.1080/10635150802422316"
+kind = "theory+algorithm"
+root = "Munch2008Assignment"
+status = "todo"
+
+[[paper]]
+id = "chao2010"
+family = 4
+order = 7
+authors = "Chao, Chiu, Jost"
+year = "2010"
+title = "Phylogenetic Diversity Measures Based on Hill Numbers"
+url = "https://doi.org/10.1098/rstb.2010.0272"
+kind = "theory"
+root = "Chao2010"
+status = "todo"
+
+[[paper]]
 id = "generalized-unifrac"
 family = 4
-order = 29
+order = 8
 short = "Generalized UniFrac"
 authors = "Chen et al."
 year = "2012"
@@ -954,9 +741,58 @@ root = "GeneralizedUnifrac"
 status = "todo"
 
 [[paper]]
+id = "amphora2"
+family = 4
+order = 9
+short = "AMPHORA2"
+authors = "Wu, Scott"
+year = "2012"
+title = "Phylogenomic Analysis of Bacterial and Archaeal Sequences with AMPHORA2"
+url = "https://doi.org/10.1093/bioinformatics/bts079"
+kind = "method"
+root = "Amphora2"
+status = "todo"
+
+[[paper]]
+id = "evans2012"
+family = 4
+order = 10
+authors = "Evans, Matsen"
+year = "2012"
+title = "The Phylogenetic Kantorovich–Rubinstein Metric for Environmental Sequence Samples"
+url = "https://doi.org/10.1111/j.1467-9868.2011.01018.x"
+kind = "theory+algorithm"
+root = "Evans2012"
+status = "todo"
+
+[[paper]]
+id = "zhang2013"
+family = 4
+order = 11
+authors = "Zhang et al."
+year = "2013"
+title = "A general species delimitation method with applications to phylogenetic placements"
+url = "https://doi.org/10.1093/bioinformatics/btt499"
+kind = "method"
+root = "Zhang2013"
+status = "todo"
+
+[[paper]]
+id = "mccoy2013"
+family = 4
+order = 12
+authors = "McCoy, Matsen"
+year = "2013"
+title = "Abundance-Weighted Phylogenetic Diversity Measures Distinguish Microbial Community States and Are Robust to Sampling Depth"
+url = "https://doi.org/10.7717/peerj.157"
+kind = "theory+algorithm"
+root = "Mccoy2013"
+status = "todo"
+
+[[paper]]
 id = "matsen2013-edge-pca"
 family = 4
-order = 30
+order = 13
 authors = "Matsen, Evans"
 year = "2013"
 title = "Edge Principal Components and Squash Clustering: Using the Special Structure of Phylogenetic Placement Data for Sample Comparison"
@@ -966,24 +802,109 @@ root = "Matsen2013EdgePca"
 status = "todo"
 
 [[paper]]
-id = "striped-unifrac"
+id = "nipperess2013"
 family = 4
-order = 31
-short = "Striped UniFrac"
-authors = "McDonald et al."
-year = "2018"
-title = "Striped UniFrac: Enabling Microbiome Analysis at Unprecedented Scale"
-url = "https://doi.org/10.1038/s41592-018-0187-8"
-kind = "theory+algorithm"
-root = "StripedUnifrac"
+order = 14
+authors = "Nipperess, Matsen"
+year = "2013"
+title = "The Mean and Variance of Phylogenetic Diversity Under Rarefaction"
+url = "https://doi.org/10.1111/2041-210X.12042"
+kind = "theory"
+root = "Nipperess2013"
 status = "todo"
 
-# Phylogenetically structured statistical inference
+[[paper]]
+id = "obrien2014"
+family = 4
+order = 15
+authors = "O’Brien et al."
+year = "2014"
+title = "A Bayesian Approach to Inferring the Phylogenetic Structure of Communities from Metagenomic Data"
+url = "https://doi.org/10.1534/genetics.114.161299"
+kind = "method"
+root = "Obrien2014"
+status = "todo"
+
+[[paper]]
+id = "phylosift"
+family = 4
+order = 16
+short = "PhyloSift"
+authors = "Darling et al."
+year = "2014"
+title = "PhyloSift: Phylogenetic Analysis of Genomes and Metagenomes"
+url = "https://doi.org/10.7717/peerj.243"
+kind = "method"
+root = "Phylosift"
+status = "todo"
+
+[[paper]]
+id = "tipp"
+family = 4
+order = 17
+short = "TIPP"
+authors = "Nguyen et al."
+year = "2014"
+title = "TIPP: Taxonomic Identification and Phylogenetic Profiling"
+url = "https://doi.org/10.1093/bioinformatics/btu721"
+kind = "method"
+root = "Tipp"
+status = "todo"
+
+[[paper]]
+id = "metannotate"
+family = 4
+order = 18
+short = "MetAnnotate"
+authors = "Petrenko et al."
+year = "2015"
+title = "MetAnnotate: Function-Specific Taxonomic Profiling and Comparison of Metagenomes"
+url = "https://doi.org/10.1186/s12915-015-0195-4"
+kind = "method"
+root = "Metannotate"
+status = "todo"
+
+[[paper]]
+id = "chao2015"
+family = 4
+order = 19
+authors = "Chao et al."
+year = "2015"
+title = "Rarefaction and Extrapolation of Phylogenetic Diversity"
+url = "https://doi.org/10.1111/2041-210X.12247"
+kind = "theory+algorithm"
+root = "Chao2015"
+status = "todo"
+
+[[paper]]
+id = "sativa"
+family = 4
+order = 20
+short = "SATIVA"
+authors = "Kozlov et al."
+year = "2016"
+title = "Phylogeny-Aware Identification and Correction of Taxonomically Mislabeled Sequences"
+url = "https://doi.org/10.1093/nar/gkw396"
+kind = "method"
+root = "Sativa"
+status = "todo"
+
+[[paper]]
+id = "wang2017"
+family = 4
+order = 21
+authors = "Wang, Zhao"
+year = "2017"
+title = "A Dirichlet-Tree Multinomial Regression Model for Associating Dietary Nutrients with Gut Microorganisms"
+url = "https://doi.org/10.1111/biom.12654"
+kind = "theory+algorithm"
+root = "Wang2017"
+status = "todo"
 
 [[paper]]
 id = "philr"
 family = 4
-order = 32
+order = 22
 short = "PhILR"
 authors = "Silverman et al."
 year = "2017"
@@ -996,7 +917,7 @@ status = "todo"
 [[paper]]
 id = "washburne2017"
 family = 4
-order = 33
+order = 23
 authors = "Washburne et al."
 year = "2017"
 title = "Phylogenetic Factorization of Compositional Data Yields Lineage-Level Associations in Microbiome Datasets"
@@ -1006,25 +927,181 @@ root = "Washburne2017"
 status = "todo"
 
 [[paper]]
-id = "wang2017"
+id = "graftm"
 family = 4
-order = 34
-authors = "Wang, Zhao"
-year = "2017"
-title = "A Dirichlet-Tree Multinomial Regression Model for Associating Dietary Nutrients with Gut Microorganisms"
-url = "https://doi.org/10.1111/biom.12654"
+order = 24
+short = "GraftM"
+authors = "Boyd, Woodcroft, Tyson"
+year = "2018"
+title = "GraftM: A Tool for Scalable, Phylogenetically Informed Classification of Genes Within Metagenomes"
+url = "https://doi.org/10.1093/nar/gky174"
+kind = "method"
+root = "Graftm"
+status = "todo"
+
+[[paper]]
+id = "hmmufotu"
+family = 4
+order = 25
+short = "HmmUFOtu"
+authors = "Zheng et al."
+year = "2018"
+title = "HmmUFOtu: An HMM and Phylogenetic Placement Based Ultra-Fast Taxonomic Assignment and OTU Picking Tool for Microbiome Amplicon Sequencing Studies"
+url = "https://doi.org/10.1186/s13059-018-1450-0"
+kind = "method"
+root = "Hmmufotu"
+status = "todo"
+
+[[paper]]
+id = "striped-unifrac"
+family = 4
+order = 26
+short = "Striped UniFrac"
+authors = "McDonald et al."
+year = "2018"
+title = "Striped UniFrac: Enabling Microbiome Analysis at Unprecedented Scale"
+url = "https://doi.org/10.1038/s41592-018-0187-8"
 kind = "theory+algorithm"
-root = "Wang2017"
+root = "StripedUnifrac"
 status = "todo"
 
 [[paper]]
 id = "czech2019-visualization"
 family = 4
-order = 35
+order = 27
 authors = "Czech, Stamatakis"
 year = "2019"
 title = "Scalable Methods for Analyzing and Visualizing Phylogenetic Placement of Metagenomic Samples"
 url = "https://doi.org/10.1371/journal.pone.0217050"
 kind = "theory+algorithm"
 root = "Czech2019Visualization"
+status = "todo"
+
+[[paper]]
+id = "gtdb-tk"
+family = 4
+order = 28
+short = "GTDB-Tk"
+authors = "Chaumeil et al."
+year = "2020"
+title = "GTDB-Tk: A Toolkit to Classify Genomes with the Genome Taxonomy Database"
+url = "https://doi.org/10.1093/bioinformatics/btz848"
+kind = "method"
+root = "GtdbTk"
+status = "todo"
+
+[[paper]]
+id = "phylomagnet"
+family = 4
+order = 29
+short = "PhyloMagnet"
+authors = "Schön, Eme, Ettema"
+year = "2020"
+title = "PhyloMagnet: Fast and Accurate Screening of Short-Read Meta-Omics Data Using Gene-Centric Phylogenetics"
+url = "https://doi.org/10.1093/bioinformatics/btz799"
+kind = "method"
+root = "Phylomagnet"
+status = "todo"
+
+[[paper]]
+id = "treesapp"
+family = 4
+order = 30
+short = "TreeSAPP"
+authors = "Morgan-Lang et al."
+year = "2020"
+title = "TreeSAPP: The Tree-Based Sensitive and Accurate Phylogenetic Profiler"
+url = "https://doi.org/10.1093/bioinformatics/btaa588"
+kind = "method"
+root = "Treesapp"
+status = "todo"
+
+[[paper]]
+id = "scrapp"
+family = 4
+order = 31
+short = "SCRAPP"
+authors = "Barbera et al."
+year = "2021"
+title = "SCRAPP: A Tool to Assess the Diversity of Microbial Samples from Phylogenetic Placements"
+url = "https://doi.org/10.1111/1755-0998.13255"
+kind = "method"
+root = "Scrapp"
+status = "todo"
+
+[[paper]]
+id = "tipp2"
+family = 4
+order = 32
+short = "TIPP2"
+authors = "Shah et al."
+year = "2021"
+title = "TIPP2: Metagenomic Taxonomic Profiling Using Phylogenetic Markers"
+url = "https://doi.org/10.1093/bioinformatics/btab023"
+kind = "method"
+root = "Tipp2"
+status = "todo"
+
+[[paper]]
+id = "gtdb-tk-2"
+family = 4
+order = 33
+short = "GTDB-Tk v2"
+authors = "Chaumeil et al."
+year = "2022"
+title = "GTDB-Tk v2: Memory Friendly Classification with the Genome Taxonomy Database"
+url = "https://doi.org/10.1093/bioinformatics/btac672"
+kind = "method"
+root = "GtdbTk2"
+status = "todo"
+
+[[paper]]
+id = "czech2022"
+family = 4
+order = 34
+authors = "Czech et al."
+year = "2022"
+title = "Metagenomic Analysis Using Phylogenetic Placement—A Review of the First Decade"
+url = "https://doi.org/10.3389/fbinf.2022.871393"
+kind = "method"
+root = "Czech2022"
+status = "todo"
+
+[[paper]]
+id = "tronko"
+family = 4
+order = 35
+short = "Tronko"
+authors = "Pipes, Nielsen"
+year = "2024"
+title = "A Rapid Phylogeny-Based Method for Accurate Community Profiling of Large-Scale Metabarcoding Datasets"
+url = "https://doi.org/10.7554/eLife.85794"
+kind = "method"
+root = "Tronko"
+status = "todo"
+
+[[paper]]
+id = "tipp3"
+family = 4
+order = 36
+short = "TIPP3"
+authors = "Shen et al."
+year = "2025"
+title = "TIPP3 and TIPP3-fast: Improved Abundance Profiling in Metagenomics"
+url = "https://doi.org/10.1371/journal.pcbi.1012593"
+kind = "method"
+root = "Tipp3"
+status = "todo"
+
+[[paper]]
+id = "tipp-sd"
+family = 4
+order = 37
+short = "TIPP-SD"
+authors = "Shen et al."
+year = "2026"
+title = "TIPP-SD: A New Method for Species Detection in Microbiomes"
+url = "https://doi.org/10.1371/journal.pcbi.1014347"
+kind = "method"
+root = "TippSd"
 status = "todo"
