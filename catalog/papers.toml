@@ -31,8 +31,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
-#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
-#               through it
+#   starred     true for a starred paper, on the maintainer's catalogue's shorter route through
+#               the field
 
 [[family]]
 id = 1
@@ -81,7 +81,7 @@ url = "https://doi.org/10.1186/1471-2105-11-538"
 kind = "method"
 root = "Pplacer"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "epa"
@@ -95,7 +95,7 @@ url = "https://doi.org/10.1093/sysbio/syr010"
 kind = "method"
 root = "Epa"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "sepp"
@@ -109,7 +109,7 @@ url = "https://doi.org/10.1142/9789814366496_0024"
 kind = "method"
 root = "Sepp"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "matsen2012"
@@ -160,7 +160,7 @@ url = "https://doi.org/10.1093/sysbio/syy054"
 kind = "method"
 root = "EpaNg"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "czech2019-multilevel"
@@ -186,7 +186,7 @@ url = "https://doi.org/10.1093/sysbio/syz063"
 kind = "theory+algorithm"
 root = "Apples"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "genesis-gappa"
@@ -436,7 +436,7 @@ url = "https://doi.org/10.1093/bioinformatics/btz068"
 kind = "method"
 root = "Rappas"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "skmer"
@@ -554,7 +554,7 @@ url = "https://doi.org/10.1038/s41588-021-00862-7"
 kind = "method"
 root = "Usher"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "matoptimize"
@@ -661,7 +661,7 @@ url = "https://doi.org/10.1128/AEM.71.12.8228-8235.2005"
 kind = "theory+algorithm"
 root = "Unifrac"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "lozupone2007"
@@ -674,7 +674,7 @@ url = "https://doi.org/10.1128/AEM.01996-06"
 kind = "theory+algorithm"
 root = "Lozupone2007"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "amphora"
@@ -775,7 +775,7 @@ url = "https://doi.org/10.1111/j.1467-9868.2011.01018.x"
 kind = "theory+algorithm"
 root = "Evans2012"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "zhang2013"
@@ -862,7 +862,7 @@ url = "https://doi.org/10.1093/bioinformatics/btu721"
 kind = "method"
 root = "Tipp"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "metannotate"
@@ -1041,7 +1041,7 @@ url = "https://doi.org/10.1111/1755-0998.13255"
 kind = "method"
 root = "Scrapp"
 status = "todo"
-landmark = true
+starred = true
 
 [[paper]]
 id = "tipp2"
