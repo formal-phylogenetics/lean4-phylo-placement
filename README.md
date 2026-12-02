@@ -30,8 +30,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. General placement](#1-general-placement) | 28 | 0 | 0 | 0 | 28 |
 | [2. Alignment-free placement](#2-alignment-free-placement) | 9 | 0 | 0 | 0 | 9 |
 | [3. Incremental reconstruction](#3-incremental-reconstruction) | 8 | 0 | 0 | 0 | 8 |
-| [4. Phylogenetic metagenomics](#4-phylogenetic-metagenomics) | 37 | 0 | 0 | 0 | 37 |
-| **All** | **82** | **0** | **0** | **0** | **82** |
+| [4. Phylogenetic metagenomics](#4-phylogenetic-metagenomics) | 38 | 0 | 0 | 0 | 38 |
+| **All** | **83** | **0** | **0** | **0** | **83** |
 
 <!-- END catalog:summary -->
 
@@ -128,6 +128,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Petrenko et al. (2015), [MetAnnotate: Function-Specific Taxonomic Profiling and Comparison of Metagenomes](https://doi.org/10.1186/s12915-015-0195-4)
 - [ ] Chao et al. (2015), [Rarefaction and Extrapolation of Phylogenetic Diversity](https://doi.org/10.1111/2041-210X.12247)
 - [ ] Kozlov et al. (2016), [Phylogeny-Aware Identification and Correction of Taxonomically Mislabeled Sequences](https://doi.org/10.1093/nar/gkw396)
+- [ ] Nguyen et al. (2016), [HIPPI: highly accurate protein family classification with ensembles of HMMs](https://doi.org/10.1186/s12864-016-3097-0)
 - [ ] Wang, Zhao (2017), [A Dirichlet-Tree Multinomial Regression Model for Associating Dietary Nutrients with Gut Microorganisms](https://doi.org/10.1111/biom.12654)
 - [ ] Silverman et al. (2017), [A Phylogenetic Transform Enhances Analysis of Compositional Microbiota Data](https://doi.org/10.7554/eLife.21887)
 - [ ] Washburne et al. (2017), [Phylogenetic Factorization of Compositional Data Yields Lineage-Level Associations in Microbiome Datasets](https://doi.org/10.7717/peerj.2969)

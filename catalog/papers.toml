@@ -14,8 +14,11 @@
 #   family      the [[family]] it belongs to (each paper is in exactly one)
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
-#   kind        "theory" (a structural, limit or estimation theorem), "theory+algorithm", or
-#               "method"
+#   kind        "theory" (a structural, limit or estimation theorem), "theory+algorithm",
+#               "theory+method", "method", "evaluation" (a study of methods on data, with
+#               definitions or claims worth formalizing), "method+evaluation", "theory+evaluation",
+#               or "survey" (a synthesis of a field or a problem: its results, methods and open
+#               questions)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -903,9 +906,22 @@ root = "Sativa"
 status = "todo"
 
 [[paper]]
-id = "wang2017"
+id = "hippi"
 family = 4
 order = 21
+short = "HIPPI"
+authors = "Nguyen et al."
+year = "2016"
+title = "HIPPI: highly accurate protein family classification with ensembles of HMMs"
+url = "https://doi.org/10.1186/s12864-016-3097-0"
+kind = "method"
+root = "Hippi"
+status = "todo"
+
+[[paper]]
+id = "wang2017"
+family = 4
+order = 22
 authors = "Wang, Zhao"
 year = "2017"
 title = "A Dirichlet-Tree Multinomial Regression Model for Associating Dietary Nutrients with Gut Microorganisms"
@@ -917,7 +933,7 @@ status = "todo"
 [[paper]]
 id = "philr"
 family = 4
-order = 22
+order = 23
 short = "PhILR"
 authors = "Silverman et al."
 year = "2017"
@@ -930,7 +946,7 @@ status = "todo"
 [[paper]]
 id = "washburne2017"
 family = 4
-order = 23
+order = 24
 authors = "Washburne et al."
 year = "2017"
 title = "Phylogenetic Factorization of Compositional Data Yields Lineage-Level Associations in Microbiome Datasets"
@@ -942,7 +958,7 @@ status = "todo"
 [[paper]]
 id = "graftm"
 family = 4
-order = 24
+order = 25
 short = "GraftM"
 authors = "Boyd, Woodcroft, Tyson"
 year = "2018"
@@ -955,7 +971,7 @@ status = "todo"
 [[paper]]
 id = "hmmufotu"
 family = 4
-order = 25
+order = 26
 short = "HmmUFOtu"
 authors = "Zheng et al."
 year = "2018"
@@ -968,7 +984,7 @@ status = "todo"
 [[paper]]
 id = "striped-unifrac"
 family = 4
-order = 26
+order = 27
 short = "Striped UniFrac"
 authors = "McDonald et al."
 year = "2018"
@@ -981,7 +997,7 @@ status = "todo"
 [[paper]]
 id = "czech2019-visualization"
 family = 4
-order = 27
+order = 28
 authors = "Czech, Stamatakis"
 year = "2019"
 title = "Scalable Methods for Analyzing and Visualizing Phylogenetic Placement of Metagenomic Samples"
@@ -993,7 +1009,7 @@ status = "todo"
 [[paper]]
 id = "gtdb-tk"
 family = 4
-order = 28
+order = 29
 short = "GTDB-Tk"
 authors = "Chaumeil et al."
 year = "2020"
@@ -1006,7 +1022,7 @@ status = "todo"
 [[paper]]
 id = "phylomagnet"
 family = 4
-order = 29
+order = 30
 short = "PhyloMagnet"
 authors = "Schön, Eme, Ettema"
 year = "2020"
@@ -1019,7 +1035,7 @@ status = "todo"
 [[paper]]
 id = "treesapp"
 family = 4
-order = 30
+order = 31
 short = "TreeSAPP"
 authors = "Morgan-Lang et al."
 year = "2020"
@@ -1032,7 +1048,7 @@ status = "todo"
 [[paper]]
 id = "scrapp"
 family = 4
-order = 31
+order = 32
 short = "SCRAPP"
 authors = "Barbera et al."
 year = "2021"
@@ -1046,7 +1062,7 @@ starred = true
 [[paper]]
 id = "tipp2"
 family = 4
-order = 32
+order = 33
 short = "TIPP2"
 authors = "Shah et al."
 year = "2021"
@@ -1059,7 +1075,7 @@ status = "todo"
 [[paper]]
 id = "gtdb-tk-2"
 family = 4
-order = 33
+order = 34
 short = "GTDB-Tk v2"
 authors = "Chaumeil et al."
 year = "2022"
@@ -1072,7 +1088,7 @@ status = "todo"
 [[paper]]
 id = "czech2022"
 family = 4
-order = 34
+order = 35
 authors = "Czech et al."
 year = "2022"
 title = "Metagenomic Analysis Using Phylogenetic Placement—A Review of the First Decade"
@@ -1084,7 +1100,7 @@ status = "todo"
 [[paper]]
 id = "tronko"
 family = 4
-order = 35
+order = 36
 short = "Tronko"
 authors = "Pipes, Nielsen"
 year = "2024"
@@ -1097,7 +1113,7 @@ status = "todo"
 [[paper]]
 id = "tipp3"
 family = 4
-order = 36
+order = 37
 short = "TIPP3"
 authors = "Shen et al."
 year = "2025"
@@ -1110,7 +1126,7 @@ status = "todo"
 [[paper]]
 id = "tipp-sd"
 family = 4
-order = 37
+order = 38
 short = "TIPP-SD"
 authors = "Shen et al."
 year = "2026"
