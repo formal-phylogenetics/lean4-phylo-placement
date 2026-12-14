@@ -305,7 +305,8 @@ title = "Fast and Accurate Distance-Based Phylogenetic Placement Using Divide an
 url = "https://doi.org/10.1111/1755-0998.13527"
 kind = "method"
 root = "Apples2"
-status = "todo"
+status = "in-progress"
+builds_on = ["apples"]
 
 [[paper]]
 id = "jiang2022"

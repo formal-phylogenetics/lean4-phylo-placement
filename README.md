@@ -27,11 +27,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. General placement](#1-general-placement) | 28 | 1 | 1 | 0 | 26 |
+| [1. General placement](#1-general-placement) | 28 | 1 | 2 | 0 | 25 |
 | [2. Alignment-free placement](#2-alignment-free-placement) | 9 | 0 | 0 | 0 | 9 |
 | [3. Incremental reconstruction](#3-incremental-reconstruction) | 8 | 0 | 0 | 0 | 8 |
 | [4. Phylogenetic metagenomics](#4-phylogenetic-metagenomics) | 38 | 0 | 0 | 0 | 38 |
-| **All** | **83** | **1** | **1** | **0** | **81** |
+| **All** | **83** | **1** | **2** | **0** | **80** |
 
 <!-- END catalog:summary -->
 
@@ -72,7 +72,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Koning, Phillips, Warnow (2021), [pplacerDC: A New Scalable Phylogenetic Placement Method](https://doi.org/10.1145/3459930.3469516)
 - [ ] Wedell, Cai, Warnow (2021), [Scalable and Accurate Phylogenetic Placement Using pplacer-XR](https://doi.org/10.1007/978-3-030-74432-8_7)
 - [ ] Hasan et al. (2022), [Distance-Based Phylogenetic Placement with Statistical Support](https://doi.org/10.3390/biology11081212)
-- [ ] Balaban et al. (2022), [Fast and Accurate Distance-Based Phylogenetic Placement Using Divide and Conquer](https://doi.org/10.1111/1755-0998.13527)
+- [ ] Balaban et al. (2022), [Fast and Accurate Distance-Based Phylogenetic Placement Using Divide and Conquer](https://doi.org/10.1111/1755-0998.13527), in progress
 - [ ] Jiang, Tabaghi, Mirarab (2022), [Learning Hyperbolic Embedding for Phylogenetic Tree Placement and Updates](https://doi.org/10.3390/biology11091256)
 - [ ] Martiniano et al. (2022), [Placing Ancient DNA Sequences into Reference Phylogenies](https://doi.org/10.1093/molbev/msac017)
 - [ ] Jiang et al. (2023), [DEPP: Deep Learning Enables Extending Species Trees Using Single Genes](https://doi.org/10.1093/sysbio/syac031), in progress
