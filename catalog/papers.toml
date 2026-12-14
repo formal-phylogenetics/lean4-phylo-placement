@@ -344,7 +344,8 @@ title = "DEPP: Deep Learning Enables Extending Species Trees Using Single Genes"
 url = "https://doi.org/10.1093/sysbio/syac031"
 kind = "method"
 root = "Depp"
-status = "in-progress"
+status = "formalized"
+commit = "52d38e324bef9d2b7caa9054b264d45dd7cd014d"
 builds_on = ["buneman1971", "jukes1969", "layer2017"]
 
 [[paper]]
