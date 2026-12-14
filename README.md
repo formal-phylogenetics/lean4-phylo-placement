@@ -27,11 +27,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. General placement](#1-general-placement) | 28 | 0 | 1 | 0 | 27 |
+| [1. General placement](#1-general-placement) | 28 | 0 | 2 | 0 | 26 |
 | [2. Alignment-free placement](#2-alignment-free-placement) | 9 | 0 | 0 | 0 | 9 |
 | [3. Incremental reconstruction](#3-incremental-reconstruction) | 8 | 0 | 0 | 0 | 8 |
 | [4. Phylogenetic metagenomics](#4-phylogenetic-metagenomics) | 38 | 0 | 0 | 0 | 38 |
-| **All** | **83** | **0** | **1** | **0** | **82** |
+| **All** | **83** | **0** | **2** | **0** | **81** |
 
 <!-- END catalog:summary -->
 
@@ -75,7 +75,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Balaban et al. (2022), [Fast and Accurate Distance-Based Phylogenetic Placement Using Divide and Conquer](https://doi.org/10.1111/1755-0998.13527)
 - [ ] Jiang, Tabaghi, Mirarab (2022), [Learning Hyperbolic Embedding for Phylogenetic Tree Placement and Updates](https://doi.org/10.3390/biology11091256)
 - [ ] Martiniano et al. (2022), [Placing Ancient DNA Sequences into Reference Phylogenies](https://doi.org/10.1093/molbev/msac017)
-- [ ] Jiang et al. (2023), [DEPP: Deep Learning Enables Extending Species Trees Using Single Genes](https://doi.org/10.1093/sysbio/syac031)
+- [ ] Jiang et al. (2023), [DEPP: Deep Learning Enables Extending Species Trees Using Single Genes](https://doi.org/10.1093/sysbio/syac031), in progress
 - [ ] Chu, Warnow (2023), [SCAMPP+FastTree: Improving Scalability for Likelihood-Based Phylogenetic Placement](https://doi.org/10.1093/bioadv/vbad008)
 - [ ] Wedell, Cai, Warnow (2023), [SCAMPP: Scaling Alignment-Based Phylogenetic Placement to Large Trees](https://doi.org/10.1109/TCBB.2022.3170386)
 - [ ] Jiang et al. (2024), [Scaling DEPP Phylogenetic Placement to Ultra-Large Reference Trees: A Tree-Aware Ensemble Approach](https://doi.org/10.1093/bioinformatics/btae361)
