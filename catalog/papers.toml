@@ -343,6 +343,7 @@ url = "https://doi.org/10.1093/sysbio/syac031"
 kind = "method"
 root = "Depp"
 status = "in-progress"
+builds_on = ["buneman1971", "jukes1969", "layer2017"]
 
 [[paper]]
 id = "scampp-fasttree"
