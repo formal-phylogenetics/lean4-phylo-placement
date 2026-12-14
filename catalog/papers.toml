@@ -345,7 +345,7 @@ url = "https://doi.org/10.1093/sysbio/syac031"
 kind = "method"
 root = "Depp"
 status = "formalized"
-commit = "b38ac8990872d44ac31fe50d0f77436940cb8b66"
+commit = "44ab9ad239789fd84839ef4646037ac032095a3c"
 builds_on = ["buneman1971", "jukes1969", "layer2017"]
 
 [[paper]]
