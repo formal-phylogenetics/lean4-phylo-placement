@@ -188,7 +188,7 @@ url = "https://doi.org/10.1093/sysbio/syz063"
 kind = "theory+algorithm"
 root = "Apples"
 status = "formalized"
-commit = "00146212d23933f33f08efd6b7df192e08b65a9c"
+commit = "17566c6878aa64f2fba00e0e39682eae44eeab61"
 starred = true
 
 [[paper]]
