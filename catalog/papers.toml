@@ -187,7 +187,7 @@ title = "APPLES: Scalable Distance-Based Phylogenetic Placement with or without 
 url = "https://doi.org/10.1093/sysbio/syz063"
 kind = "theory+algorithm"
 root = "Apples"
-status = "todo"
+status = "in-progress"
 starred = true
 
 [[paper]]

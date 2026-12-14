@@ -27,11 +27,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. General placement](#1-general-placement) | 28 | 0 | 0 | 0 | 28 |
+| [1. General placement](#1-general-placement) | 28 | 0 | 1 | 0 | 27 |
 | [2. Alignment-free placement](#2-alignment-free-placement) | 9 | 0 | 0 | 0 | 9 |
 | [3. Incremental reconstruction](#3-incremental-reconstruction) | 8 | 0 | 0 | 0 | 8 |
 | [4. Phylogenetic metagenomics](#4-phylogenetic-metagenomics) | 38 | 0 | 0 | 0 | 38 |
-| **All** | **83** | **0** | **0** | **0** | **83** |
+| **All** | **83** | **0** | **1** | **0** | **82** |
 
 <!-- END catalog:summary -->
 
@@ -63,7 +63,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Matsen, Gallagher, McCoy (2013), [Minimizing the Average Distance to a Closest Leaf in a Phylogenetic Tree](https://doi.org/10.1093/sysbio/syt044)
 - [ ] ★ Barbera et al. (2019), [EPA-ng: Massively Parallel Evolutionary Placement of Genetic Sequences](https://doi.org/10.1093/sysbio/syy054)
 - [ ] Czech, Barbera, Stamatakis (2019), [Methods for Automatic Reference Trees and Multilevel Phylogenetic Placement](https://doi.org/10.1093/bioinformatics/bty767)
-- [ ] ★ Balaban, Sarmashghi, Mirarab (2020), [APPLES: Scalable Distance-Based Phylogenetic Placement with or without Alignments](https://doi.org/10.1093/sysbio/syz063)
+- [ ] ★ Balaban, Sarmashghi, Mirarab (2020), [APPLES: Scalable Distance-Based Phylogenetic Placement with or without Alignments](https://doi.org/10.1093/sysbio/syz063), in progress
 - [ ] Czech, Barbera, Stamatakis (2020), [Genesis and Gappa: Processing, Analyzing and Visualizing Phylogenetic (Placement) Data](https://doi.org/10.1093/bioinformatics/btaa070)
 - [ ] Rabiee, Mirarab (2020), [INSTRAL: Discordance-Aware Phylogenetic Placement Using Quartet Scores](https://doi.org/10.1093/sysbio/syz045)
 - [ ] Balaban, Mirarab (2020), [Phylogenetic Double Placement of Mixed Samples](https://doi.org/10.1093/bioinformatics/btaa489)
