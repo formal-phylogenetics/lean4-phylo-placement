@@ -188,7 +188,7 @@ url = "https://doi.org/10.1093/sysbio/syz063"
 kind = "theory+algorithm"
 root = "Apples"
 status = "formalized"
-commit = "17566c6878aa64f2fba00e0e39682eae44eeab61"
+commit = "51793eb57bebe66146078ec77f43c6b7675523ea"
 starred = true
 
 [[paper]]
@@ -345,7 +345,7 @@ url = "https://doi.org/10.1093/sysbio/syac031"
 kind = "method"
 root = "Depp"
 status = "formalized"
-commit = "44ab9ad239789fd84839ef4646037ac032095a3c"
+commit = "ee254b3ac7d47e8493e87f3b0aead18847f3f17f"
 builds_on = ["buneman1971", "jukes1969", "layer2017"]
 
 [[paper]]
